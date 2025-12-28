@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Flowbite Card Scroll Fix",
+  "version": "1.0",
+  "description": "Adds scrollbar to long Flowbite cards automatically.",
+  "content_scripts": [
+    {
+      "matches": ["https://web.metodbox.com/raporlar/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
