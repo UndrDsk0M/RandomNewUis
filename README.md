@@ -7,4 +7,8 @@ Extentions are mostly unpacked and shows up as Folders so you have:
 3. enter the developer mode(its mostly on top right)
 4. Click on Load unpacked extention and select the folder
 
-And you are ready to go! extentions will work whenever you open the site automaticly! 
+And you are ready to go! extentions will work whenever you open the site automaticly!
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
